@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume | Musku Bhuvana Reddy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    background: #0f1c2e;
+}
+
+iframe {
+    width: 100%;
+    height: 100vh;
+    border: none;
+}
+</style>
+
+</head>
+<body oncontextmenu="return false">
+
+<iframe 
+src="resume.pdf#toolbar=0&navpanes=0&scrollbar=0">
+</iframe>
+
+<script>
+// Disable right click
+document.addEventListener('contextmenu', event => event.preventDefault());
+
+// Disable Ctrl+S / Ctrl+P
+document.addEventListener('keydown', function(e) {
+    if ((e.ctrlKey && e.key === 's') || 
+        (e.ctrlKey && e.key === 'p')) {
+        e.preventDefault();
+    }
+});
+</script>
+
+</body>
+</html>
